@@ -151,12 +151,24 @@ The Cairo test suite (`contracts/src/tests.cairo` and `contracts/src/tests_phase
 
 ---
 
-## Starknet Sepolia verification
+## Starknet Sepolia deployment
 
-All 7 core release classes pass live Starknet Sepolia (`SN_SEPOLIA`) `estimateDeclareFee` validation (`simError: null`), configured for Circle Native USDC (`0x053b40a647cedfca6ca84f542a0fe36736031905a9639a7f19a3c1e66bfd5080`, 6 decimals, confidential unit rate `1000` = `0.001 USDC`).
+All 7 release classes are declared and deployed live on Starknet Sepolia (`SN_SEPOLIA`), configured for Circle Native USDC (`0x0512feac6339ff7889822cb5aa2a86c848e9d392bb0e3e237c008674feed8343`, 6 decimals, confidential unit rate `1000` = `0.001 USDC`, `bit_size = 32`).
+
+| Contract | Sepolia Address | Class Hash |
+|--|--|--|
+| Circle Native USDC | `0x0512feac6339ff7889822cb5aa2a86c848e9d392bb0e3e237c008674feed8343` | `0x78a357382d29a07ab7e32c5ce3ffae20021abee67c353b8885737b1d643eac9` |
+| Garaga Semaphore Verifier | `0x36898f647ac18579a25a5044a06d3e7d5b207dc1513721acc239ca7eeb6e465` | `0x13884f25f6d63f02eba8271ebb094b515efd5076a8691bd78efb7b9059ec14a` |
+| `ObibaTongoVault` | `0x3fd733e73efdd8df3a256f9a1ccce5f32f4090b51cc3683bfeaea3d934a6420` | `0xa93975bf160aaa64cf8afe6541fc93c0fc97fbcdd86344cafcf4a9ee4d4357` |
+| `ObibaTongoLedger` | `0x5125e8d06875b9bc8d86eff48a0c047cdfa7b33a2eb5a2f3bfe1e0286e5b605` | `0x2b6db3594749b746faf762453d6822f9c4c284d9d7db0b19298b7b3f925863b` |
+| `ObibaPrivacyGateway` | `0x394e0a4fbcc13c41e316f211f540fb50b653e42e20610daddae287edf7e2f61` | `0x4457370898bc92af2fef8e825d7539df1d9d0afadd35decbd98d1a2bd464e8` |
+| `ObibaShieldedPool` | `0xeae8e64b775146d213d06868ad6b64b164bdb8c545728298cf393b9f6df4de` | `0x4092d98f3b675cb9b56b44d03542736fa702b3efd017c60455addc9fd0344e` |
+| `ObibaComplianceRegistry` | `0x605d2fe43805cdde3d2139904377490a1c4b82abc347c335f6b43e57b8588b9` | `0x56f4ff3bb412431be36c72ee56beea0dc229c51b4c93e31d159333117969350` |
+| `ObibaPersonalAccount` | `0x754d986250c345e087637c0ba2913af4e3ef9890cf3320f5193c6c2d6b665f1` | `0x70aecf0307aa835a8bd356fd8790e90c164c5e1fb795e6ef080362c3cc346f` |
+| `ObibaBusinessAccount` | `0x6c481af6ddce5ea2b3cc9cd068327360f261ae276b89ca2df99af80f3335e8f` | `0x63dafb6f5c0ae49f192ca2356244214565ed2b5f3785abb9e04e726fee73a54` |
 
 <details>
-<summary>Phase 2 compiled release classes (SN_SEPOLIA)</summary>
+<summary>Compiled release classes (SN_SEPOLIA)</summary>
 
 | Contract | Sierra Felts | Class Hash | Compiled Class Hash |
 |--|--:|--|--|
