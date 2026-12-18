@@ -1,0 +1,5 @@
+target/
+.deps/
+.env*
+*.log
+.DS_Store
